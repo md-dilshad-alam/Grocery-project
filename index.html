@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grocery Items Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+
+  <div class="container">
+    <form >
+       <h2>Grocery-Items Project</h2>
+       <label for="myInput">Grocery-Items:</label>
+       <input type="text" id="myInput" placeholder="Enter Item Here">
+       <label for="quantity">Quantity:</label>
+       <input type="text" id="quantity" placeholder="Quantity Of Products">
+       <label for="myDate">Date:</label>
+       <input type="date" id="myDate" onclick="this.showPicker()">
+      <button type="submit" onclick="addInput()" id="add-btn">Add</button>
+    </form>
+    
+    <ul id="list"></ul>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
